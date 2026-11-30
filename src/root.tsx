@@ -9,6 +9,7 @@ import {
   useLocation,
   type MetaFunction,
 } from "react-router";
+import { Analytics } from "@vercel/analytics/react";
 import Background from "@/components/Background";
 import ContactDialog from "@/components/ContactDialog";
 import { services } from "@/data/services";
@@ -253,6 +254,7 @@ function ContactDialogController() {
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
+      <Analytics />
       <PostHogAnalytics />
       <MotionRuntime />
       <GlobalCursor />
